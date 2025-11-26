@@ -1,5 +1,5 @@
 ## Hey! I'm Gavin.
-I'm a full-stack developer new to open source, looking to contribute
+I'm a software engineer open to new roles and looking for projects to contribute to
 <!--
 **gavinw2143/gavinw2143** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
